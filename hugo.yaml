@@ -125,7 +125,7 @@ params:
         icon: discord-selfhst
       - title: Linkedin
         url: "https://www.linkedin.com/in/baptiste-crouvizier-8485a43b0"
-        icon: linkedin-selfhst
+        icon: linkedin
       - title: Strava
         url: "https://www.strava.com/athletes/339450930"
         icon: strava-color
