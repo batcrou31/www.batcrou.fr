@@ -33,14 +33,31 @@ layout: hextra-home
 
 <div class="hx:mt-6 hx:mb-6">
 {{< hextra/hero-subtitle >}}
-  Mes derniers Tutoriels :
+  Catégories :
 {{< /hextra/hero-subtitle >}}
 </div>
 
-{{< hextra/feature-grid cols="1" >}}
-{{< cards cols="3" >}}
-  {{< card link="virtualisation/hyperv/install-vm" title="Création d'une machine virtuelle sur Hyper-V" image="/images/virtualisation/cover-hyperv-install-vm.png" imageStyle="object-fit:cover; aspect-ratio:16/9;" tag="22/11/2026" tagColor="blue" tagIcon="upload" >}}
-  {{< card link="docker/compose/guacamole" title="Installation et configuration d'Apache Guacamole avec une base de donnée MySQL" image="/images/compose/cover-guacamole.png" imageStyle="object-fit:cover; aspect-ratio:16/9;" tag="20/11/2026" tagColor="blue" tagIcon="upload" >}}
-  {{< card link="linux/debian/tiger_vnc" title="Installation et configuration de TigerVNC sur un environnement de bureau Xfce" image="/images/debian/cover-vnc-xfce.png" imageStyle="object-fit:cover; aspect-ratio:16/9;" tag="29/10/2026" tagColor="blue" tagIcon="upload" >}}
-{{< /cards >}}
-{{< /hextra/feature-grid >}}  
+{{< hextra/feature-grid >}}
+  {{< hextra/feature-card
+    title="Cisco"
+    subtitle="Tutoriel sur la configuration de materiels Cisco"
+    class="hx:aspect-auto hx:md:aspect-[1.1/1] hx:max-md:min-h-[340px]"
+    imageClass="hx:top-[40%] hx:left-[24px] hx:w-[180%] hx:sm:w-[110%] hx:dark:opacity-80"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(10, 145, 223, 0.15),hsla(0,0%,100%,0));"
+    link="/reseau/cisco"
+  >}}
+  {{< hextra/feature-card
+    title="Markdown is All You Need"
+    subtitle="Compose with just Markdown. Enrich with Shortcode components."
+    class="hx:aspect-auto hx:md:aspect-[1.1/1] hx:max-lg:min-h-[340px]"
+    imageClass="hx:top-[40%] hx:left-[36px] hx:w-[180%] hx:sm:w-[110%] hx:dark:opacity-80"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(142,53,74,0.15),hsla(0,0%,100%,0));"
+  >}}
+  {{< hextra/feature-card
+    title="Full Text Search"
+    subtitle="Built-in full text search with FlexSearch, no extra setup required."
+    class="hx:aspect-auto hx:md:aspect-[1.1/1] hx:max-md:min-h-[340px]"
+    imageClass="hx:top-[40%] hx:left-[36px] hx:w-[110%] hx:sm:w-[110%] hx:dark:opacity-80"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
+  >}}
+{{< /hextra/feature-grid >}}
