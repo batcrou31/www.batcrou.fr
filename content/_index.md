@@ -28,21 +28,3 @@ layout: hextra-home
   {{< card link="about" title="À propos" icon="question-mark-circle" >}}
 {{< /cards >}}
 {{< /hextra/feature-grid >}}  
-
-{{< /hextra/hero-container >}}
-
-<div class="hx:mt-6 hx:mb-6">
-{{< hextra/hero-subtitle >}}
-  Catégories :
-{{< /hextra/hero-subtitle >}}
-</div>
-
-{{< hextra/feature-grid >}}
-  {{< hextra/feature-card
-    title="Cisco"
-    subtitle="Tutoriel sur les différents équipements réseau Cisc : switch, routeur et firewall."
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(22, 134, 209, 0.15),hsla(0,0%,100%,0));"
-    link="/reseau/cisco"
-  >}}
-
-{{< /hextra/feature-grid >}}
