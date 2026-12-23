@@ -28,3 +28,6 @@ layout: hextra-home
   {{< card link="about" title="À propos" icon="question-mark-circle" >}}
 {{< /cards >}}
 {{< /hextra/feature-grid >}}  
+
+{{< /hextra/hero-container >}}
+
