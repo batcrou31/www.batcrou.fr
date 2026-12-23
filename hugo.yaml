@@ -102,7 +102,13 @@ params:
 
   navbar:
     displayTitle: true
-    displayLogo: false
+    displayLogo: true
+    logo:
+      path: favicon.svg
+      # dark: images/logo-dark.svg
+      # width: 40
+      # height: 20
+      # link: /
     width: wide
 
   footer:
