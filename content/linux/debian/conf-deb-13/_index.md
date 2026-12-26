@@ -55,19 +55,19 @@ nano /etc/apt/sources.list.d/debian.sources
 Ajout des dépôts selon sa version :
 
 ``` Bash {filename="/etc/apt/sources.list.d/debian.sources"}
-    Types: deb deb-src
-    URIs: https://deb.debian.org/debian
-    Suites: trixie trixie-updates
-    Components: main non-free-firmware
-    Enabled: yes
-    Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+Types: deb deb-src
+URIs: https://deb.debian.org/debian
+Suites: trixie trixie-updates
+Components: main non-free-firmware
+Enabled: yes
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
 
-    Types: deb deb-src
-    URIs: https://security.debian.org/debian-security
-    Suites: trixie-security
-    Components: main non-free-firmware
-    Enabled: yes
-    Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+Types: deb deb-src
+URIs: https://security.debian.org/debian-security
+Suites: trixie-security
+Components: main non-free-firmware
+Enabled: yes
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
 ```
 
 Puis enlever le support d'installation :
