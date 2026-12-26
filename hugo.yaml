@@ -1,5 +1,5 @@
 # Hugo configuration file
-title: Baptiste Crouvizier
+title: batcrou.fr
 
 # baseURL: "https://doc.batcrou.ovh/"
 
@@ -145,7 +145,3 @@ frontmatter:
     - lastmod
     - :fileModTime
     - date
-
-services:
-  googleAnalytics:
-    ID: G-8SGZJJPSTF
