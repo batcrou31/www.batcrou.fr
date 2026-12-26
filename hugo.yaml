@@ -145,3 +145,7 @@ frontmatter:
     - lastmod
     - :fileModTime
     - date
+
+services:
+  googleAnalytics:
+    ID: G-8SGZJJPSTF
