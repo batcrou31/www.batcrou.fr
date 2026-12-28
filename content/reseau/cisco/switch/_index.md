@@ -310,7 +310,3 @@ Ajout des VLANs autorisés sur la liaison trunk et contrôle de l'état des trun
 Switch(config-if)#switchport trunk allowed vlan add 70,50,60,40
 Switch#show interfaces trunk
 ```
-
-## 9. VoIP
-
-Configuration de base de la VoIP via l'interface web du téléphone **Enterprise IP Phone SIP-T41
