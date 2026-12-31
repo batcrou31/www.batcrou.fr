@@ -22,20 +22,12 @@ layout: hextra-home
 {{< /hextra/hero-subtitle >}}
 </div>
 
-{{< hextra/feature-grid >}}
-  {{< hextra/feature-card
-    title="Mon CV"
-    link="cv_crouvizier_baptiste_12-11-2026.pdf"
-    icon="academic-cap"
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(194,97,254,0.15),hsla(0,0%,100%,0));"
-  >}}
-  {{< hextra/feature-card
-    title="À propos"
-    link="about"
-    icon="question-mark-circle"
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(194,97,254,0.15),hsla(0,0%,100%,0));"
-  >}}
-{{< /hextra/feature-grid >}} 
+{{< hextra/feature-grid cols="1" >}}
+{{< cards cols="2" >}}
+  {{< card link="cv_crouvizier_baptiste_12-11-2026.pdf" title="Mon CV" icon="academic-cap" style="background: radial-gradient(ellipse at 50% 80%,rgba(40, 95, 214, 0.15),hsla(0,0%,100%,0));" >}}
+  {{< card link="about" title="À propos" icon="question-mark-circle" >}}
+{{< /cards >}}
+{{< /hextra/feature-grid >}}  
 
 {{< /hextra/hero-container >}}
 
