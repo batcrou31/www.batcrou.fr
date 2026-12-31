@@ -93,7 +93,6 @@ params:
   dateFormat: "2 January 2006"
   # Display the author of the last modification
   displayUpdatedAuthor: false
-  displayToggle: false  
   externalLinkDecoration: true
   
   page:
