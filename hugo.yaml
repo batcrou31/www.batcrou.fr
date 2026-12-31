@@ -100,14 +100,11 @@ params:
     width: wide
 
   navbar:
-    displayTitle: true
+    displayTitle: false
     displayLogo: true
     logo:
-      path: favicon.svg
-      # dark: images/logo-dark.svg
-      width: 50
-      height: 30
-      # link: /
+      path: images/logo.svg
+      width: 175
     width: wide
   
   theme:
