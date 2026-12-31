@@ -109,7 +109,12 @@ params:
       height: 30
       # link: /
     width: wide
-
+  
+  theme:
+    # light | dark | system
+    default: light
+    displayToggle: true
+  
   footer:
     enable: true
     displayCopyright: true
