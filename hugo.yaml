@@ -103,7 +103,7 @@ params:
     displayTitle: false
     displayLogo: true
     logo:
-      path: images/batcrou.svg
+      path: images/batcroufr.svg
       width: 175
     width: wide
   
