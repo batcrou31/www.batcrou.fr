@@ -24,19 +24,10 @@ layout: hextra-home
 
 {{< hextra/feature-grid cols="1" >}}
 {{< cards cols="2" >}}
-  {{< card
-    link="cv_crouvizier_baptiste_12-11-2026.pdf"
-    title="Mon CV"
-    icon="academic-cap"
-    style="background: radial-gradient(ellipse at 50% 80%, rgba(59,130,246,0.20), rgba(147,51,234,0.10), transparent);"
-  >}}
-  {{< card
-    link="about"
-    title="À propos"
-    icon="question-mark-circle"
-  >}}
+  {{< card link="cv_crouvizier_baptiste_12-11-2026.pdf" title="Mon CV" icon="academic-cap" >}}
+  {{< card link="about" title="À propos" icon="question-mark-circle" >}}
 {{< /cards >}}
-{{< /hextra/feature-grid >}}
+{{< /hextra/feature-grid >}}  
 
 {{< /hextra/hero-container >}}
 
