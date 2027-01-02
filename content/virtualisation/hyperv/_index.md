@@ -1,11 +1,11 @@
 ---
-title: Tutoriels Hyper-V
+title: Hyper-V
 description: "Installation et configuration du service sous Windows, création et configuration de machines virtuelles."
 toc: false
 layout: wide
 ---
 
-<div class="hx:mt-6"></div>
+<div class="hx:mt-4"></div>
 
 <p class="hx:mb-12 hx:text-center hx:text-lg hx:text-gray-500 hx:dark:text-gray-400">
 Installation et configuration du service sous Windows, création et configuration de machines virtuelles.
