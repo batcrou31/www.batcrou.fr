@@ -11,8 +11,6 @@ layout: wide
 Installation et configuration du service sous Windows, création et configuration de machines virtuelles.
 </p>
 
-<div class="hx:mt-4"></div>
-
 {{< cards >}}
   {{< card
         link="install-vm"
