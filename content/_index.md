@@ -37,7 +37,7 @@ layout: hextra-home
     title="Tutoriels Cisco"
     subtitle="Configuration de base, IP, VLAN, etc..."
     icon="cisco-blue"
-    card link="reseau/cisco"
+    link="reseau/cisco"
     style="background: radial-gradient(ellipse at 50% 80%,rgba(0,188,235,0.5),hsla(0,0%,100%,0));"
   >}}
   {{< hextra/feature-card
