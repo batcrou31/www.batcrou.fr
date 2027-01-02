@@ -104,12 +104,13 @@ params:
     displayLogo: true
     logo:
       path: images/batcroufr.svg
+      dark: images/batcroufr_dark.svg
       width: 175
     width: wide
   
   theme:
     # light | dark | system
-    default: light
+    default: system
     displayToggle: true
   
   footer:
