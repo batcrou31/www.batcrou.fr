@@ -31,6 +31,7 @@ layout: hextra-home
 
 {{< /hextra/hero-container >}}
 
+<div class="hx:mb-6">
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
     title="Tutoriels Cisco"
@@ -55,3 +56,4 @@ layout: hextra-home
     style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
   >}}
 {{< /hextra/feature-grid >}}
+</div>
