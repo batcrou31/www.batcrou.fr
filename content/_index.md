@@ -31,7 +31,7 @@ layout: hextra-home
 
 {{< /hextra/hero-container >}}
 
-<div class="hx:mb-6">
+<div class="hx:mt-6 hx:mb-6">
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
     title="Tutoriels Cisco"
