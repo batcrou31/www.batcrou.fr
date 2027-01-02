@@ -43,7 +43,7 @@ menu:
       weight: 2
       params:
         type: menu
-    - name: "Cisco IOS"
+    - name: "Cisco"
       pageRef: /reseau/cisco
       parent: reseau
       weight: 1
