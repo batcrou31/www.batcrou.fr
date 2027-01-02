@@ -49,10 +49,10 @@ layout: hextra-home
   >}}
   {{< hextra/feature-card
     title="Tutoriels Hyper-V"
-    subtitle="Installation et configuration du service sous Windows, création de machines virtuelles et configuration des cartes réseau et des disques virtuels."
+    subtitle="Installation et configuration du service sous Windows, création et configuration de machines virtuelles."
     icon="windows-10"
     link="virtualisation/hyperv"
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(0,173,239,0.5),hsla(0,0%,100%,0));"
   >}}
 {{< /hextra/feature-grid >}}
 </div>

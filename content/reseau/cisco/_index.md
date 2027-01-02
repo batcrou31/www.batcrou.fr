@@ -1,5 +1,6 @@
 ---
 title: Tutoriels Cisco
+description: "Configuration de base (IP, VLAN, routage, etc...) sur des commutateurs et routeurs."
 toc: false
 layout: wide
 ---

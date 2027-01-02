@@ -1,5 +1,6 @@
 ---
 title: Tutoriels Docker compose
+description: "Installation et configuration de différents services à l’aide de Docker et de son plugin Docker Compose."
 toc: false
 layout: wide
 ---
