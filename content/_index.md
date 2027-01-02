@@ -35,21 +35,23 @@ layout: hextra-home
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
     title="Tutoriels Cisco"
-    subtitle="Configuration de base, IP, VLAN, etc..."
+    subtitle="Configuration de base (IP, VLAN, routage, etc...) sur des commutateurs et routeurs."
     icon="cisco-blue"
     link="reseau/cisco"
     style="background: radial-gradient(ellipse at 50% 80%,rgba(0,188,235,0.5),hsla(0,0%,100%,0));"
   >}}
   {{< hextra/feature-card
-    title="Markdown is All You Need"
-    subtitle="Compose with just Markdown. Enrich with Shortcode components."
-    icon="cisco-blue"
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(142,53,74,0.15),hsla(0,0%,100%,0));"
+    title="Tutoriels Docker"
+    subtitle="Installation et configuration de différents services à l’aide de Docker et de son plugin Docker Compose."
+    icon="docker-legacy"
+    link="docker/compose"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(0,143,226,0.5),hsla(0,0%,100%,0));"
   >}}
   {{< hextra/feature-card
-    title="Full Text Search"
-    subtitle="Built-in full text search with FlexSearch, no extra setup required."
-    icon="cisco-blue"
+    title="Tutoriels Hyper-V"
+    subtitle="Installation et configuration du service sous Windows, création de machines virtuelles et configuration des cartes réseau et des disques virtuels."
+    icon="windows-10"
+    link="virtualisation/hyperv"
     style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
   >}}
 {{< /hextra/feature-grid >}}
