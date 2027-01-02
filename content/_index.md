@@ -33,6 +33,7 @@ layout: hextra-home
 
 <div class="hx:mt-12">
 {{< hextra/feature-grid >}}
+
   {{< hextra/feature-card
     title="Tutoriels Cisco"
     subtitle="Configuration de base (IP, VLAN, routage, etc...) sur des commutateurs et routeurs."
@@ -54,5 +55,28 @@ layout: hextra-home
     link="virtualisation/hyperv"
     style="background: radial-gradient(ellipse at 50% 80%,rgba(0,173,239,0.5),hsla(0,0%,100%,0));"
   >}}
+
+  {{< hextra/feature-card
+    title="Tutoriels Debian"
+    subtitle="Installation et configuration de base, déploiement de différents services en ligne de commande."
+    icon="debian"
+    link="linux/debian"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(168,0,48,0.5),hsla(0,0%,100%,0));"
+  >}}
+  {{< hextra/feature-card
+    title="Tutoriels Docker"
+    subtitle="Installation et configuration de différents services à l’aide de Docker et de son plugin Docker Compose."
+    icon="docker-legacy"
+    link="docker/compose"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(0,143,226,0.5),hsla(0,0%,100%,0));"
+  >}}
+  {{< hextra/feature-card
+    title="Tutoriels Hyper-V"
+    subtitle="Installation et configuration du service sous Windows, création et configuration de machines virtuelles."
+    icon="windows-10"
+    link="virtualisation/hyperv"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(0,173,239,0.5),hsla(0,0%,100%,0));"
+  >}}
+
 {{< /hextra/feature-grid >}}
 </div>
